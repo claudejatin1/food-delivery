@@ -7,6 +7,12 @@ A 3D food delivery driving game for phones and desktop browsers. Everything is i
 - **Computer:** download `index.html` and double-click it.
 - **Phone:** host the file and open its address. GitHub Pages works: Settings > Pages > Deploy from a branch > `main`, `/ (root)`.
 
+## Install it
+
+On the [live page](https://claudejatin1.github.io/food-delivery/), choose **Install app** or **Add to Home screen** in the browser menu. On an iPhone use Share, then *Add to Home Screen*. The game gets its own icon, opens full screen and works offline.
+
+`manifest.webmanifest`, `icons/` and `sw.js` make this work. `sw.js` fetches new files whenever there is a connection, so it needs no change when the game is updated.
+
 ## Controls
 
 | Action | Buttons | Swipe on the road | Keyboard |
